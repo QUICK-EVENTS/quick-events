@@ -1,21 +1,23 @@
 {
-  "name": "events",
-  "version": "3.3.0",
+  "name": "quick-events",
+  "version": "2.1.1",
   "description": "Node's event emitter for all engines.",
   "keywords": [
+    "quick",
     "events",
+    "quick-events",
     "eventEmitter",
     "eventDispatcher",
     "listeners"
   ],
-  "author": "Irakli Gozalishvili <rfobic@gmail.com> (http://jeditoolkit.com)",
+  "author": "Vincenzo Dunlap <vincenzodunlap37@outlook.com>",
   "repository": {
     "type": "git",
-    "url": "git://github.com/browserify/events.git",
-    "web": "https://github.com/browserify/events"
+    "url": "git://github.com/QUICK-EVENTS/quick-events.git",
+    "web": "https://github.com/QUICK-EVENTS/quick-events"
   },
   "bugs": {
-    "url": "http://github.com/browserify/events/issues/"
+    "url": "https://github.com/QUICK-EVENTS/quick-events/issues/"
   },
   "main": "./events.js",
   "engines": {
